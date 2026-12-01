@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/birthday-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/birthday_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Slash Commands` `Dark Studio` `Birthday` `Community` `Scheduler`
 
 ## 🚀 Setup
